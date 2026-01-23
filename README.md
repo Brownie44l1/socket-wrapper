@@ -1,4 +1,4 @@
-# Production-Grade TCP Network Library for Go
+# TCP Network Library for Go
 
 A high-performance, Linux-native TCP networking library built directly on syscalls for educational purposes and deep understanding of network programming fundamentals.
 
