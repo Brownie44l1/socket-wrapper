@@ -89,21 +89,18 @@ func (c *Config) Validate() error {
 	return nil
 }
 
-// WithPort sets the port
 func (c *Config) WithPort(port int) *Config {
 	c.Port = port
 	return c
 }
 
-// WithReusePort enables SO_REUSEPORT
-func (c *Config) WithReusePort(enable bool) *Config {
-	c.ReusePort = enable
+func (c *Config) WithReusePort(reusePort bool) *Config {
+	c.ReusePort = reusePort
 	return c
 }
 
-// WithMaxConns sets the maximum concurrent connections
-func (c *Config) WithMaxConns(max int) *Config {
-	c.MaxConns = max
+func (c *Config) WithMaxConns(maxConns int) *Config {
+	c.MaxConns = maxConns
 	return c
 }
 
