@@ -94,11 +94,6 @@ func (c *Config) WithPort(port int) *Config {
 	return c
 }
 
-func (c *Config) WithReusePort(reusePort bool) *Config {
-	c.ReusePort = reusePort
-	return c
-}
-
 func (c *Config) WithMaxConns(maxConns int) *Config {
 	c.MaxConns = maxConns
 	return c
